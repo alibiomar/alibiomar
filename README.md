@@ -25,8 +25,9 @@ All 11 projects: [omaralibi.tn/#work](https://omaralibi.tn/#work)
 </p>
 
 <picture data-importer="pacman">
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/alibiomar/alibiomar/pacman-output/galaga-contribution-graph-dark.svg?game=galaga">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/alibiomar/alibiomar/pacman-output/galaga-contribution-graph.svg?game=galaga">
-  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/alibiomar/alibiomar/pacman-output/galaga-contribution-graph.svg?game=galaga">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/alibiomar/alibiomar/pacman-output/puzzle-bobble-contribution-graph-dark.svg?game=puzzle-bobble">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/alibiomar/alibiomar/pacman-output/puzzle-bobble-contribution-graph.svg?game=puzzle-bobble">
+  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/alibiomar/alibiomar/pacman-output/puzzle-bobble-contribution-graph.svg?game=puzzle-bobble">
 </picture>
+
 <a href="mailto:alibiomar3@gmail.com"><img src="assets/footer.svg" width="100%" alt="report Let's build something severity note"/></a>
